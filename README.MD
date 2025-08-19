@@ -1,1 +1,1 @@
-![Supabase screenshot](./web_supabase/supabase_screenshot.png)
+![Supabase screenshot](./supabase_screenshot.png)
